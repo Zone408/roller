@@ -1,0 +1,1 @@
+loadstring(game:HttpGet(('https://raw.githubusercontent.com/dark-loader/Pet-Randomizer/refs/heads/main/Lua')))()
